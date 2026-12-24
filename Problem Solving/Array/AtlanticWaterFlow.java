@@ -9,6 +9,7 @@ class Solution {
         if (heights == null || heights.length == 0 ||
             heights[0].length == 0)
             return res;
+        
 
         int row = heights.length;
         int col = heights[0].length;
